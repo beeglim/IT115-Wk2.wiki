@@ -1,4 +1,4 @@
-# Table of Contents
+# Topics
 
 * [[History of Low and High Level Languages]] by Bee Lim
 * [[Low Level language]] by Steven Case
