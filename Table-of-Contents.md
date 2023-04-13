@@ -3,7 +3,6 @@
 * [[History of Low and High Level Languages]] by Bee Lim
 * [[High Level Languages]] by Addison Kelly
 * [[General Performance Differences between Low Level and High Level Languages]] by Reisz
-
-* Low Level Languages by Steven Case
+* [[Low Level language]] by Steven Case
 
 
